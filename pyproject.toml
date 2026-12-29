@@ -1,0 +1,29 @@
+[project]
+name = "rag-langchain-proj1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Aviral", email = "joshiaviral2116@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "deepagents>=0.7.58",
+    "langchain>=1.7.1",
+    "langchain-groq>=1.2.1",
+    "langchain-huggingface>=1.3.0",
+    "langchain-text-splitters>=1.2.0",
+    "numpy>=2.6.0",
+    "pypdf>=7.4.2",
+    "python-dotenv>=1.2.5",
+    "requests>=2.34.2",
+    "sentence-transformers>=6.3.0",
+    "streamlit>=1.69.0",
+]
+
+[project.scripts]
+rag-langchain-proj1 = "rag_langchain_proj1:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"

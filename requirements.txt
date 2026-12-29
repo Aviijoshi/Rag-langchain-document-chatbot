@@ -1,0 +1,10 @@
+streamlit
+deepagents
+langchain
+langchain-core
+langchain-groq
+langchain-huggingface
+langchain-text-splitters
+sentence-transformers
+pypdf
+python-dotenv
